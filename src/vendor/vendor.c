@@ -2360,7 +2360,7 @@ int Discover_AllDM(kv_vector_t *rdk_objects, kv_vector_t *rdk_params)
     // Iterate over all parameters and objects found
     elem = elems;
     component = NULL;
-    char* component_name = NULL;
+    const char* component_name = NULL;
     while(elem)
     {
         component = elem->component;
